@@ -47,3 +47,75 @@ flowchart LR
     EDA --> D6["T6 - Temas transversales"]
     EDA --> DR["Retos"]
 ```
+# Diagrama del estudiante
+
+Qué información tiene cada estudiante del grado.
+
+```mermaid
+flowchart LR
+    ES(["Estudiante"])
+
+    ES --> DP["Datos personales"]
+    DP --> DP1["Nombre y apellidos"]
+    DP --> DP2["DNI / NIE"]
+    DP --> DP3["Fecha de nacimiento"]
+    DP --> DP4["Dirección"]
+    DP --> DP5["Teléfono y correo personal"]
+    DP --> DP6["Foto"]
+
+    ES --> DA["Datos académicos"]
+    DA --> DA1["N.º de expediente"]
+    DA --> DA2["Correo institucional"]
+    DA --> DA3["Titulación / grado"]
+    DA --> DA4["Plan de estudios"]
+    DA --> DA5["Fecha de ingreso"]
+    DA --> DA6["Vía de acceso y nota de acceso"]
+
+    ES --> MA["Matrícula"]
+    MA --> MA1["Curso académico (2026-2027)"]
+    MA --> MA2["Curso (1.º, 2.º...)"]
+    MA --> MA3["Semestre"]
+    MA --> MA4["Grupo"]
+    MA --> MA5["Asignaturas matriculadas"]
+    MA --> MA6["Créditos matriculados"]
+    MA --> MA7["N.º de convocatoria"]
+
+    ES --> HO["Horario"]
+    HO --> HO1["Día y hora de cada clase"]
+    HO --> HO2["Aula"]
+    HO --> HO3["Tipo: teoría / prácticas / laboratorio"]
+    HO --> HO4["Profesor de cada asignatura"]
+    HO --> HO5["Tutorías"]
+
+    ES --> CA["Calificaciones"]
+    CA --> CA1["Notas de evaluación continua"]
+    CA --> CA2["Notas de parciales"]
+    CA --> CA3["Nota de prácticas"]
+    CA --> CA4["Nota final por asignatura"]
+    CA --> CA5["Convocatoria ordinaria / extraordinaria"]
+
+    ES --> EX["Expediente académico"]
+    EX --> EX1["Asignaturas aprobadas"]
+    EX --> EX2["Asignaturas suspensas / pendientes"]
+    EX --> EX3["Créditos superados"]
+    EX --> EX4["Nota media"]
+    EX --> EX5["Matrículas de honor"]
+    EX --> EX6["Convalidaciones y reconocimientos"]
+
+    ES --> CAL["Calendario"]
+    CAL --> CAL1["Fechas de exámenes"]
+    CAL --> CAL2["Entregas de trabajos"]
+    CAL --> CAL3["Periodos lectivos y festivos"]
+
+    ES --> EC["Datos económicos"]
+    EC --> EC1["Precio de la matrícula"]
+    EC --> EC2["Pagos y recibos"]
+    EC --> EC3["Becas y ayudas"]
+    EC --> EC4["Descuentos"]
+
+    ES --> OT["Otros"]
+    OT --> OT1["Prácticas en empresa"]
+    OT --> OT2["Movilidad (Erasmus)"]
+    OT --> OT3["Trabajo de Fin de Grado"]
+    OT --> OT4["Certificados emitidos"]
+```
